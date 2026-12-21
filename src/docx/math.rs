@@ -13,7 +13,7 @@
 //! | `\sqrt{x}`, `\sqrt[n]{x}` | `m:rad` |
 //! | `\sum`, `\prod`, `\int`, `\iint`, `\oint`, `\bigcup`… with bounds | `m:nary` |
 //! | `\lim`, `\max`, `\min`, `\sup`, `\inf`, `\operatorname*` with a subscript | `m:func` + `m:limLow` |
-//! | `\left( … \middle| … \right)`, matched `( )` and `[ ]`, `\binom` | `m:d` |
+//! | `\left( … \middle\| … \right)`, matched `( )` and `[ ]`, `\binom` | `m:d` |
 //! | `matrix`, `pmatrix`, `bmatrix`, `Bmatrix`, `vmatrix`, `Vmatrix`, `cases`, `array`, `aligned`, `align`, `gathered`, `split` | `m:m` (in `m:d` for the bracketed ones) |
 //! | `\hat`, `\bar`, `\vec`, `\tilde`, `\dot`, `\ddot`, `\check`, `\breve`, `\widehat`… | `m:acc` |
 //! | `\overline`, `\underline` | `m:bar` |
