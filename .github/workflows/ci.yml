@@ -63,7 +63,8 @@ jobs:
       # toolchain: the runner's clang does it for both targets (an app build uses Xcode's
       # or the NDK's). For iOS, cc-rs asks `xcrun` for the SDK unless SDKROOT is set; Linux
       # has no `xcrun`, and assembling psm's one `.s` file needs no SDK header, so an empty
-      # directory stands in for it.
+      # directory stands in for it. Only there: on macOS SDKROOT also steers the host link
+      # of every build script, and an empty one leaves `ld` without libSystem.
       - name: Cross-device check (iOS, Android — core library)
         env:
           CC_aarch64_linux_android: clang
@@ -71,8 +72,10 @@ jobs:
           CC_aarch64_apple_ios: clang
           AR_aarch64_apple_ios: ar
         run: |
-          export SDKROOT="$RUNNER_TEMP/empty-ios-sdk"
-          mkdir -p "$SDKROOT"
+          if ! command -v xcrun >/dev/null; then
+            export SDKROOT="$RUNNER_TEMP/empty-ios-sdk"
+            mkdir -p "$SDKROOT"
+          fi
           for target in aarch64-apple-ios aarch64-linux-android; do
             cargo check --lib --no-default-features --target "$target"
             cargo check --lib --no-default-features --features svg --target "$target"
