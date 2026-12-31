@@ -2,7 +2,7 @@
 name: md2star-rs
 description: >-
   Markdown to DOCX, PPTX and PDF in pure Rust, and DOCX or PPTX back to Markdown, with no Pandoc, no LibreOffice and nothing shelled out; the core compiles for iOS and Android. Word output with citations from a .bib, native equations, embedded images and a reference doc template; decks on a template's own layouts, chosen deterministically, with --min-pt; PDF through Typst in memory (feature pdf); a twin that reads a docx or pptx back into editable Markdown; an audit of any pptx for overlaps, off-slide shapes, tiny type and low contrast. Use when the user says "convert this markdown to Word", "markdown to docx", "make a deck from this markdown", "markdown to PDF without LaTeX", "use our corporate template", "turn this pptx back into markdown", "audit this deck", "a single binary or a phone app with no Pandoc", or names cargo add md2star-rs, md2star-rs docx, md2docx or md2pptx. Do NOT use to read a PDF back into Markdown (no OCR), for a full CSL style, to author the Markdown itself, or for HTML output.
-license: Apache-2.0
+license: BSD-3-Clause
 metadata:
   author: Warith Harchaoui
   contact: warithmetics@deraison.ai

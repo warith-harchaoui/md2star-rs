@@ -172,4 +172,4 @@ the light part on one Ubuntu job. No tracked file may hold a machine's path:
 
 ## License
 
-Apache-2.0, see [`LICENSE`](LICENSE).
+BSD 3-Clause licence, see [`LICENSE`](LICENSE).

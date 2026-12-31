@@ -14,7 +14,7 @@ edition = "2021"
 # 1.85.0. The floor comes from the dependency tree (image, time, zip), not from this
 # crate's own code; the 1.74 declared until 0.4.3 had quietly stopped being true.
 rust-version = "1.88"
-license = "Apache-2.0"
+license = "BSD-3-Clause"
 description = "Markdown → DOCX, PPTX and PDF, and DOCX/PPTX back to Markdown, in pure Rust: no Pandoc, no LibreOffice, no subprocess. Citations, native equations, template-driven slide layouts, a deck audit. The cross-device port of md2star."
 repository = "https://github.com/warith-harchaoui/md2star-rs"
 homepage = "https://deraison.ai/ai-helpers"

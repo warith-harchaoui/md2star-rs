@@ -179,4 +179,4 @@ contenir le chemin d'une machine : `tests/no_personal_paths.rs` y veille.
 
 ## Licence
 
-Apache-2.0, voir [`LICENSE`](LICENSE).
+Licence BSD 3-Clause, voir [`LICENSE`](LICENSE).
